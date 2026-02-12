@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Repository Diagram</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+    <div class="mermaid">
+flowchart TD
+    node_0("📁 ")
+        class node_0 directory
+    node_main_go["🐹 main.go"]
+        class node_main_go go-file
+    node_game("📁 game")
+        class node_game directory
+    node_game_board_go["🐹 board.go"]
+        class node_game_board_go go-file
+    node_static("📁 static")
+        class node_static directory
+    node_static_script_js["🟨 script.js"]
+        class node_static_script_js javascript-file
+    node_0 --> node_main_go
+    node_root --> node_0
+    node_game --> node_game_board_go
+    node_root --> node_game
+    node_static --> node_static_script_js
+    node_root --> node_static
+    classDef directory fill:#e1f5fe,stroke:#0277bd,stroke-width:2px
+    classDef python-file fill:#fff3e0,stroke:#ff6f00,stroke-width:1px
+    classDef javascript-file fill:#fff8e1,stroke:#fbc02d,stroke-width:1px
+    classDef typescript-file fill:#e3f2fd,stroke:#1976d2,stroke-width:1px
+    classDef go-file fill:#e8f5e8,stroke:#4caf50,stroke-width:1px
+    classDef rust-file fill:#fce4ec,stroke:#e91e63,stroke-width:1px
+    classDef generic-file fill:#f5f5f5,stroke:#757575,stroke-width:1px
+    </div>
+    <script>
+        mermaid.initialize({startOnLoad: true});
+    </script>
+</body>
+</html>
