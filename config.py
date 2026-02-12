@@ -3,12 +3,10 @@ from typing import Set, Dict, Optional
 from pathlib import Path
 from enum import Enum
 
-class DiagramType(Enum):
-    """Types of diagrams the tool can generate"""
-    HIERARCHY = "hierarchy"          # File/folder structure tree
-    DEPENDENCIES = "dependencies"    # Import/dependency relationships between files
-    CLASSES = "classes"             # Class inheritance and composition
-    MODULES = "modules"             # Module-level relationships and imports
+cclass DiagramType(Enum):
+    DEPENDENCY_TREE = "dependency_tree"     # Hierarchical dependency tree
+    C4_COMPONENT = "c4_component"          # C4 Level 3 - Components
+    C4_CONTAINER = "c4_container"          # C4 Level 2 - Containers
 
 class OutputFormat(Enum):
     """Supported output diagram formats"""
